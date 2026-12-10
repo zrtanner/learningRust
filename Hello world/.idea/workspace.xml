@@ -14,13 +14,75 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="cT5J83Hl" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0070370807547184" />
+      <entry key="MS500" value="1.5624606443359275" />
+      <entry key="S2" value="4.511947240035553" />
+      <entry key="S5" value="7.401015051543222" />
+      <entry key="S10" value="9.00302940774892" />
+      <entry key="S30" value="14.551864013141511" />
+      <entry key="S60" value="29.234504656808657" />
+      <entry key="M2" value="55.42510559686045" />
+      <entry key="M5" value="91.15528149898302" />
+      <entry key="M10" value="109.62117346046641" />
+      <entry key="M15" value="116.80479348853473" />
+      <entry key="M30" value="124.5800377493788" />
+      <entry key="H1" value="128.7059203992906" />
+      <entry key="H2" value="130.83147946878995" />
+      <entry key="H4" value="131.91031140409598" />
+      <entry key="D1" value="132.81762631023315" />
+      <entry key="W1" value="132.97392796443822" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.050723948073966615" />
+      <entry key="MS500" value="0.8759546092828064" />
+      <entry key="S2" value="4.152899379128153" />
+      <entry key="S5" value="7.2207926956010065" />
+      <entry key="S10" value="8.904743718222523" />
+      <entry key="S30" value="14.513704774652888" />
+      <entry key="S60" value="29.20958065534104" />
+      <entry key="M2" value="55.40774577256461" />
+      <entry key="M5" value="91.14574423807622" />
+      <entry key="M10" value="109.61574162488658" />
+      <entry key="M15" value="116.80100071333942" />
+      <entry key="M30" value="124.57804862495428" />
+      <entry key="H1" value="128.70490125018577" />
+      <entry key="H2" value="130.83096356309198" />
+      <entry key="H4" value="131.91005184481483" />
+      <entry key="D1" value="132.81758282520227" />
+      <entry key="W1" value="132.9739217467502" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NHtHQIHqPUYwTUbC9wy5yppoZJ" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -32,6 +94,8 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
     "nodejs_package_manager_path": "npm",
     "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
@@ -75,5 +139,8 @@
       <updated>1796915743156</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
